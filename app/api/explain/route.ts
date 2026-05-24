@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { explain } from "@/lib/explain";
 
-export const runtime = "nodejs";
+export const runtime = "edge";
 
 export async function POST(req: Request) {
   try {
